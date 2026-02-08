@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Data & Models
+data/chroma/
+*.db
+mlflow.db
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+evaluation_results.csv
+debug_retrieval.py
+list_models.py
+
+# CRITICAL: Nested project folder (accidentally copied)
+legal-kmk/
